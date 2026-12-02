@@ -1,0 +1,6 @@
+{
+  "name": "MarketPulse",
+  "description": "Professional financial charting, technical analysis, market screener, price alerts, and paper trading terminal for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

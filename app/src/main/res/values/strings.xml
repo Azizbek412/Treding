@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MarketPulse</string>
+    <string name="nav_chart">Chart</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_trade">Trade</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_search_symbol">Search symbols</string>
+    <string name="action_indicators">Indicators</string>
+    <string name="action_alerts">Alerts</string>
+    <string name="action_save_chart">Save chart</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_theme_toggle">Toggle theme</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_fullscreen">Toggle fullscreen</string>
+    <string name="action_screenshot">Save chart snapshot</string>
+    <string name="paper_trading_disclaimer">Paper Trading Simulator — Virtual Funds Only. No real-money orders are executed.</string>
+    <string name="demo_mode_notice">DEMO MODE: Configure FINNHUB_API_KEY in AI Studio Secrets for live Stocks, Forex &amp; Calendar.</string>
+</resources>
